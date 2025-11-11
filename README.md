@@ -2,6 +2,7 @@ bu discord botu başlatılıp ünlem başında olacak şekilde !go yazıldığı
 
 
 
+![Uploading 2025-11-11.png…]()
 
 
 
